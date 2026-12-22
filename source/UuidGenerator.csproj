@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>UuidGenerator</AssemblyName>
+    <RootNamespace>UuidGenerator</RootNamespace>
+    <Version>1.0.0</Version>
+    <FileVersion>1.0.0.0</FileVersion>
+    <Product>UUID Generator</Product>
+    <Description>Generates version 4 and version 7 UUIDs offline and inspects any UUID.</Description>
+  </PropertyGroup>
+  <Import Project="..\shared\Utility.props" />
+</Project>
